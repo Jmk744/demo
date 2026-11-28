@@ -376,3 +376,10 @@ footer { padding: 28px 0 34px; font-size: 13px; color: var(--ink-soft); text-ali
   .direction-name { font-size: 22px; }
   .direction-num { width: 22px; }
 }
+/* Длинное название без логотипа (>13 знаков): в шапке мельче и в 2 строки — название не сокращаем */
+.brand.brand-long { font-size: 17px; line-height: 1.1; flex-shrink: 1; min-width: 0; max-width: 58%; }
+@media (min-width: 760px) { .brand.brand-long { font-size: 21px; max-width: 46%; } }
+/* Длинное слово в главном заголовке (напр. «ламинирование»): мельче, чтобы не вылезало на узком телефоне */
+h1.h1-long { font-size: 38px; overflow-wrap: break-word; }
+@media (max-width: 359px) { h1.h1-long { font-size: 34px; } }
+@media (min-width: 760px) { h1.h1-long { font-size: 64px; } }
